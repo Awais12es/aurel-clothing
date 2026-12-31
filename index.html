@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111111" />
+    <title>AUREL — Modern Pakistani Fashion</title>
+    <meta name="description" content="Shop premium modern eastern wear by AUREL. Fast delivery across Pakistan." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%23171715'/%3E%3Cpath d='M24 7 40 36H32l-3.6-7H19.6L16 36H8L24 7Zm0 14-3 7h6Z' fill='white'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="welcome-page" aria-label="Welcome to AUREL">
+      <div class="welcome-top">
+        <a class="brand welcome-brand" href="#" aria-label="AUREL home">
+          <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="AUREL logo">
+            <path d="M24 4 42 36H34l-4.2-8H18.2L14 36H6L24 4Zm0 12.8L21 24h6l-3-7.2Z" />
+            <circle cx="24" cy="39" r="3" />
+          </svg>
+          <span>AUREL</span>
+        </a>
+      </div>
+      <div class="welcome-art welcome-art-left"></div>
+      <div class="welcome-art welcome-art-right"></div>
+      <div class="welcome-content">
+        <p class="eyebrow">Welcome to AUREL</p>
+        <h1>Style that feels<br /><em>like you.</em></h1>
+        <button class="welcome-enter" type="button">Enter the store <span>→</span></button>
+      </div>
+      <div class="welcome-footer">
+        <span>Modern Pakistani Fashion</span>
+        <span>Est. 2026</span>
+      </div>
+    </div>
+
+    <div class="announcement">
+      <span>Free delivery on orders above Rs. 5,000</span>
+      <a href="https://wa.me/923228739309" target="_blank" rel="noopener">Need help? WhatsApp us</a>
+    </div>
+
+    <header class="nav-wrap">
+      <nav class="nav" aria-label="Main navigation">
+        <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+        <a class="brand" href="#" aria-label="AUREL home">
+          <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="AUREL logo">
+            <path d="M24 4 42 36H34l-4.2-8H18.2L14 36H6L24 4Zm0 12.8L21 24h6l-3-7.2Z" />
+            <circle cx="24" cy="39" r="3" />
+          </svg>
+          <span>AUREL</span>
+        </a>
+        <div class="nav-links">
+          <a href="#shop">New In</a>
+          <a href="#shop">Women</a>
+          <a href="#shop">Men</a>
+          <a href="#shop" data-category-link="eid">Eid Edit</a>
+          <a href="#shop" data-category-link="best">Bestsellers</a>
+          <a href="#story">Our Story</a>
+        </div>
+        <div class="nav-actions">
+          <button class="icon-button search-button" type="button" aria-label="Search">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+          </button>
+          <button class="bag-button" type="button" aria-label="Shopping bag">
+            <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+            <span class="bag-count">0</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="eyebrow">The Eid Collection · 2026</p>
+          <h1>Dress with <em>distinction.</em></h1>
+          <p class="hero-copy">Thoughtfully crafted essentials for the moments that become memories.</p>
+          <a class="primary-button" href="#shop">Explore Collection <span>↗</span></a>
+        </div>
+        <div class="hero-media" aria-label="AUREL fashion collection">
+          <div class="hero-panel panel-left"></div>
+          <div class="hero-panel panel-right"></div>
+        </div>
+      </section>
+
+      <section class="marquee" aria-label="Brand values">
+        <div class="marquee-track">
+          <span>Premium fabrics</span><b>•</b><span>Designed in Pakistan</span><b>•</b><span>Pan-Pakistan delivery</span><b>•</b>
+          <span>Premium fabrics</span><b>•</b><span>Designed in Pakistan</span><b>•</b><span>Pan-Pakistan delivery</span><b>•</b>
+        </div>
+      </section>
+
+      <section class="shop-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Curated for you</p>
+            <h2>New arrivals</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Product categories">
+            <button class="filter active" type="button" data-filter="all">All</button>
+            <button class="filter" type="button" data-filter="women">Women</button>
+            <button class="filter" type="button" data-filter="men">Men</button>
+            <button class="filter" type="button" data-filter="eid">Eid</button>
+            <button class="filter" type="button" data-filter="best">Bestsellers</button>
+          </div>
+        </div>
+
+        <button class="upload-toggle" type="button" aria-expanded="false">
+          <span>Upload your clothing photos</span><b>＋</b>
+        </button>
+        <form class="product-uploader" hidden>
+          <div class="upload-fields">
+            <label>
+              Product photos
+              <input class="upload-images" type="file" accept="image/*" multiple />
+            </label>
+            <label>
+              Product name
+              <input class="upload-name" type="text" placeholder="e.g. Rose Pink Lawn Set" />
+            </label>
+            <label>
+              Price (Rs.)
+              <input class="upload-price" type="number" min="1" placeholder="4990" />
+            </label>
+            <label>
+              Category
+              <select class="upload-category">
+                <option value="women">Women</option>
+                <option value="men">Men</option>
+                <option value="eid">Eid</option>
+                <option value="best">Bestsellers</option>
+              </select>
+            </label>
+          </div>
+          <div class="upload-preview"></div>
+          <button class="upload-submit" type="submit">Add to collection</button>
+        </form>
+
+        <div class="product-grid">
+          <article class="product-card" data-category="women eid best">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1583391733981-8492daf6d2d2?auto=format&fit=crop&w=900&q=88" data-fallback="assets/product-noor.svg" alt="Ivory embroidered kurta set" />
+              <span class="product-tag">New</span>
+              <button class="wishlist" type="button" aria-label="Add Ivory Noor Set to wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div><h3>Ivory Noor Set</h3><p>Embroidered lawn · 3 piece</p></div>
+              <strong>Rs. 5,850</strong>
+            </div>
+            <button class="order-button add-to-cart" type="button" data-product="Ivory Noor Set" data-price="5850" data-image="assets/product-noor.svg">Add to cart</button>
+          </article>
+
+          <article class="product-card" data-category="women eid">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=88" data-fallback="assets/product-green.svg" alt="Sage green long dress" />
+              <span class="product-tag">Bestseller</span>
+              <button class="wishlist" type="button" aria-label="Add Sable Green Ensemble to wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div><h3>Sable Green Ensemble</h3><p>Textured lawn · 2 piece</p></div>
+              <strong>Rs. 4,790</strong>
+            </div>
+            <button class="order-button add-to-cart" type="button" data-product="Sable Green Ensemble" data-price="4790" data-image="assets/product-green.svg">Add to cart</button>
+          </article>
+
+          <article class="product-card" data-category="men eid best">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=88" data-fallback="assets/product-men.svg" alt="Classic men's beige kurta" />
+              <button class="wishlist" type="button" aria-label="Add Sandstone Kurta to wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div><h3>Sandstone Kurta</h3><p>Premium cotton · Relaxed fit</p></div>
+              <strong>Rs. 3,950</strong>
+            </div>
+            <button class="order-button add-to-cart" type="button" data-product="Sandstone Kurta" data-price="3950" data-image="assets/product-men.svg">Add to cart</button>
+          </article>
+
+          <article class="product-card" data-category="men">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=88" data-fallback="assets/product-black.svg" alt="Classic black men's shirt" />
+              <span class="product-tag dark">Limited</span>
+              <button class="wishlist" type="button" aria-label="Add Midnight Classic to wishlist">♡</button>
+            </div>
+            <div class="product-info">
+              <div><h3>Midnight Classic</h3><p>Washed cotton · Regular fit</p></div>
+              <strong>Rs. 3,290</strong>
+            </div>
+            <button class="order-button add-to-cart" type="button" data-product="Midnight Classic" data-price="3290" data-image="assets/product-black.svg">Add to cart</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="story" id="story">
+        <div class="story-image"></div>
+        <div class="story-content">
+          <p class="eyebrow">The AUREL philosophy</p>
+          <h2>Made for a life<br />well lived.</h2>
+          <p>We believe the clothes you wear should feel like a second skin—beautiful, effortless, and distinctly yours. AUREL brings modern silhouettes together with the timeless craft of Pakistan.</p>
+          <a class="text-link" href="#shop">Discover our story <span>→</span></a>
+        </div>
+      </section>
+
+      <section class="delivery">
+        <div class="delivery-item">
+          <span>01</span>
+          <div><h3>Nationwide delivery</h3><p>Dispatched across Pakistan in 2–5 working days.</p></div>
+        </div>
+        <div class="delivery-item">
+          <span>02</span>
+          <div><h3>Easy WhatsApp orders</h3><p>Choose your piece and place your order directly.</p></div>
+        </div>
+        <div class="delivery-item">
+          <span>03</span>
+          <div><h3>Cash on delivery</h3><p>Available nationwide for your convenience.</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-brand">
+        <a class="brand footer-logo" href="#">
+          <svg class="brand-mark" viewBox="0 0 48 48"><path d="M24 4 42 36H34l-4.2-8H18.2L14 36H6L24 4Zm0 12.8L21 24h6l-3-7.2Z"/><circle cx="24" cy="39" r="3"/></svg>
+          <span>AUREL</span>
+        </a>
+        <p>Modern clothing. Timeless confidence.</p>
+      </div>
+      <div class="footer-links">
+        <div><h4>Shop</h4><a href="#shop">New arrivals</a><a href="#shop">Women</a><a href="#shop">Men</a></div>
+        <div><h4>Contact</h4><a href="https://wa.me/923228739309" target="_blank" rel="noopener">WhatsApp</a><a href="tel:+923228739309">0322 8739309</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 AUREL</span><span>Pakistan</span></div>
+    </footer>
+
+    <div class="search-overlay" aria-hidden="true">
+      <button class="search-close" type="button" aria-label="Close search">×</button>
+      <form class="search-form">
+        <label for="search-input">What are you looking for?</label>
+        <div><input id="search-input" type="search" placeholder="Search the collection" /><button type="submit">Search</button></div>
+      </form>
+    </div>
+
+    <a class="whatsapp-float" href="https://wa.me/923228739309" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 32 32"><path d="M16 3A12.8 12.8 0 0 0 5 22l-2 7 7-2A12.8 12.8 0 1 0 16 3Zm7 18.2c-.3.8-1.7 1.6-2.4 1.7-.6.1-1.4.2-2.4-.1-.6-.2-1.3-.4-2.2-.8a11 11 0 0 1-5.1-4.5c-.5-.8-.9-1.8-.9-2.8 0-1 .5-1.5.7-1.7.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.3.1.5 0 .7l-.4.6c-.2.2-.3.4-.1.7.2.3.7 1.2 1.6 2 .9.8 1.7 1.1 2 1.3.3.1.5.1.7-.1l1-1.1c.2-.2.4-.2.7-.1l1.9.9c.3.1.5.2.6.3.1.2.1 1.1-.1 1.9Z"/></svg>
+    </a>
+
+    <div class="cart-overlay" aria-hidden="true"></div>
+    <aside class="cart-drawer" aria-hidden="true" aria-label="Shopping cart">
+      <div class="cart-header">
+        <h2>Your bag <span class="cart-header-count">(0)</span></h2>
+        <button class="cart-close" type="button" aria-label="Close bag">×</button>
+      </div>
+      <div class="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total"><span>Subtotal</span><strong>Rs. 0</strong></div>
+        <button class="checkout-button" type="button">Checkout on WhatsApp</button>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
